@@ -1,12 +1,14 @@
 # Presentation Manager (PM)
 
-[Open Presentation Manager](https://mazhar17.github.io/pm) · v2.7.1
+[Open Presentation Manager](https://mazhar17.github.io/pm) · v2.7.2
 
 A mouse-first classroom presenter for PDFs, documents, spreadsheets, slides, images, videos, webpages and YouTube by Prof. Mazharul Islam. Double-click **index.html** in a recent desktop Chrome or Edge browser. The file works offline with no installation, build step or sign-in.
 
 ## Open a saved lecture from Windows
 
-Double-click a trusted **.milp** file in File Explorer. The presenter opens the saved starting tab directly in your default browser. A new page opens for each file so an existing class is not replaced. Your source file is unchanged. Save a new workspace to keep edits. For unfamiliar files, first review the contents using **Open workspace** in the app. Saved online resources can contact their sites when displayed.
+Older **.milp** workspaces still open. Save one again to create a **.pm** copy. The original stays unchanged.
+
+Double-click a trusted **.pm** file in File Explorer. The presenter opens the saved starting tab directly in your default browser. A new page opens for each file so an existing class is not replaced. Your source file is unchanged. Save a new workspace to keep edits. For unfamiliar files, first review the contents using **Open workspace** in the app. Saved online resources can contact their sites when displayed.
 
 The Windows launcher uses your local Python installation, serves the presenter on 127.0.0.1 and transfers only the selected workspace using a one-time link. Double-click the file again if you refresh the page. The automatic server stops after ten idle minutes. A manually started **Start Presenter.py** server stays open until stopped. Browser settings and local sessions can differ between the launcher, a directly opened HTML file and a hosted site.
 
@@ -75,8 +77,8 @@ To show a specific video, copy its link and choose **Add a video link**. Launch 
 
 1. Open your materials and arrange the tabs. Set the PDF pages, prepare diagrams, pause videos at useful moments and set any repeat ranges. Complete any active BOPPPS activity before saving.
 2. Click **Workspace** in the top bar. On narrow screens and in full screen, use the folder icon. Name the lecture, for example **ME4011 Lecture 04**, and choose which tab should appear first. Check the estimated size and click **Save workspace**.
-3. Look in Downloads for the **.milp** file. It contains the local materials, including entire video files. Keep enough free disk space and allow the download to finish. Test the file before leaving the original computer. You can copy it to another computer that has Presentation Manager v2.4 or later.
-4. On the home screen choose **Open workspace**, or drop one .milp file into the app. During a lecture choose **Workspace → Open workspace**. Review the list and select **Restore workspace**. This replaces the current tabs and stops any projection. Use a workspace you trust. Online tabs contact their providers when opened.
+3. Look in Downloads for the **.pm** file. It contains the local materials, including entire video files. Keep enough free disk space and allow the download to finish. Test the file before leaving the original computer. You can copy it to another computer that has Presentation Manager v2.4 or later.
+4. On the home screen choose **Open workspace**, or drop one .pm file into the app. During a lecture choose **Workspace → Open workspace**. Review the list and select **Restore workspace**. This replaces the current tabs and stops any projection. Use a workspace you trust. Online tabs contact their providers when opened.
 5. Reconnect the projector when ready. Videos open paused. The timer starts with the saved duration and waits for you to press Start. Changes do not update the downloaded copy automatically. Use Save workspace again for a new copy.
 
 **Instructor copy.** A workspace is unencrypted. It includes the original local files, active document sessions, annotations, private notes, whiteboards, BOPPPS plans, saved frames and online addresses. A document you added without visiting can include its last locally saved session. Never put a private workspace in a public repository. Use Export PDF to share an annotated handout.
@@ -226,6 +228,8 @@ Each slide has independent board ink and slide ink. Switching pages closes the b
 All PDF rendering and drawing happen in the browser. Local materials work offline. Online tabs contact their providers. Adding YouTube loads the official player API. Preferences are stored locally where supported. Sessions are stored in IndexedDB in the browser profile, keyed to the PDF content. Identical copies share sessions. Changed PDFs, other browsers, private windows and a published site can have separate storage. Clearing browser data can delete notes. On shared computers, protect your profile and remove private sessions before leaving. The original PDF is unchanged. The backup is not a PDF and does not contain your PDF pages. CSV exports slide numbers with separate counts for PDF and whiteboard strokes. Only restore your own backups. Interactive PDF forms and embedded video are outside this release. Large or complex slides may take longer to render from disk.
 
 ## Release notes
+2.7.2 — New workspaces use .pm. File selection, drag and drop and the Windows launcher also accept legacy .milp workspaces.
+
 2.7.1 — Renamed the app Presentation Manager (PM), added the PM favicon and updated the license links. Existing .milp files remain compatible.
 
 2.7.0 — Added direct Windows workspace opening, configurable timer warnings and formatted private notes above the projector controls.

@@ -748,7 +748,7 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 </head>
 <body>
 <div id="home">
-<header><div class="brand"><img width="42" height="42" alt="PM" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ctitle%3EPM%3C%2Ftitle%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23143cbd%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20fill-rule%3D%22evenodd%22%20d%3D%22M7%2015h13a11%2011%200%200%201%200%2022h-6v7H7zm7%207v8h6a4%204%200%200%200%200-8Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M33%2044V15h6l7%2012%207-12h6v29h-7V29l-6%2010-6-10v15Z%22%2F%3E%3Cpath%20stroke%3D%22%2360f0ce%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20d%3D%22M10%2051h44%22%2F%3E%3C%2Fsvg%3E">Presentation Manager <span class="ver">v2.7.1</span></div>
+<header><div class="brand"><img width="42" height="42" alt="PM" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ctitle%3EPM%3C%2Ftitle%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23143cbd%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20fill-rule%3D%22evenodd%22%20d%3D%22M7%2015h13a11%2011%200%200%201%200%2022h-6v7H7zm7%207v8h6a4%204%200%200%200%200-8Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M33%2044V15h6l7%2012%207-12h6v29h-7V29l-6%2010-6-10v15Z%22%2F%3E%3Cpath%20stroke%3D%22%2360f0ce%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20d%3D%22M10%2051h44%22%2F%3E%3C%2Fsvg%3E">Presentation Manager <span class="ver">v2.7.2</span></div>
 <nav><button data-do="settings" data-i="gear" title="Settings"><span class="wide">Settings</span></button><button data-do="help" data-i="help"><span class="wide">Quick guide</span></button></nav></header>
 <main>
 <div class="hero">
@@ -757,7 +757,7 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 <p>Present PDFs, documents, spreadsheets and slides alongside images, videos and web resources.</p>
 <div class="row"><button data-do="resource" data-i="plus" class="primary">Add resource</button><button data-do="openPack" data-i="folder" class="line">Open workspace</button></div>
 <button id="sample24" data-do="demo" data-i="play">Try demo</button>
-<div class="hint" data-i="lock">Drop local files or a saved .milp workspace here.</div></div>
+<div class="hint" data-i="lock">Drop local files or a saved .pm workspace here.</div></div>
 <svg class="art" viewBox="0 0 500 390" role="img" aria-label="Example of a lecture slide annotated with a daily load curve">
 <defs><filter id="sh" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#243c71" flood-opacity=".16"/></filter><linearGradient id="area" x2="0" y2="1"><stop stop-color="#5089ff" stop-opacity=".38"/><stop offset="1" stop-color="#73a1ff" stop-opacity=".06"/></linearGradient></defs>
 <g transform="rotate(7 250 190)"><rect x="83" y="64" width="348" height="245" rx="16" fill="#325ce0"/></g>
@@ -958,7 +958,7 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 <p id="privacy23"></p><p id="bad23" role="alert"></p>
 <div class="buttons23"><button type="button" id="dismiss23" class="line">Cancel</button><button class="primary" id="submit23">Add tab</button></div>
 </form></dialog>
-<input type="file" id="packFile" accept=".milp" hidden>
+<input type="file" id="packFile" accept=".pm,.milp" hidden>
 <dialog id="pack24" aria-labelledby="packHeading">
  <div class="head23"><h2 id="packHeading">Save workspace</h2><button id="packClose" data-i="close" title="Close"></button></div>
  <div id="packSave"><label for="packTitle">Workspace name</label><input id="packTitle" type="text" maxlength="100" placeholder="ME4011 · Lecture 1" autocomplete="off"></div>
@@ -1049,9 +1049,9 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 <p>For privacy, use Win + P → Extend and open the separate projector. Screen duplication or sharing the whole desktop reveals previews. Online previews contact their sites and sound can reach shared speakers.</p>
 <p>Add the YouTube homepage, search results or a channel as a webpage. Open YouTube or search from the saved tab. Browsing opens separately. Copy a video URL and click Add a video link for in-app playback.</p>
 <h3>Save and reopen the entire class</h3>
-<p>On Windows with the file association installed, double-click a trusted .milp file to open it directly in a new browser tab. You can also use Open workspace to review the contents before restoring.</p>
-<p>Open Workspace (folder icon), name the lecture and select its opening tab. Save workspace downloads one .milp file with your local files, tab order, document positions, drawings, instructor notes and online links. Keep it private. It can be large.</p>
-<p>Choose Open workspace or drop the .milp file. Check the preview, select the first tab and choose Restore workspace. This closes any projector window and replaces open tabs. Media stays paused. Save a new copy after changes.</p>
+<p>On Windows with the file association installed, double-click a trusted .pm file to open it directly in a new browser tab. You can also use Open workspace to review the contents before restoring.</p>
+<p>Open Workspace (folder icon), name the lecture and select its opening tab. Save workspace downloads one .pm file with your local files, tab order, document positions, drawings, instructor notes and online links. Keep it private. It can be large.</p>
+<p>Choose Open workspace or drop the .pm file. Earlier .milp workspaces open the same way. Saving creates a new .pm copy. Check the preview, select the first tab and choose Restore workspace. This closes any projector window and replaces open tabs. Media stays paused. Save a new copy after changes.</p>
 <h3>Webpages and YouTube</h3>
 <p>For YouTube, start with Start Presenter.py or use the hosted version. Choose Add resource, paste a public HTTPS link, name the tab and select Add tab. For YouTube, set optional start and end times, then use Repeat to replay a section.</p>
 <p>In Presenter view, online content opens on the projector. Move your mouse there to interact with a website. Use the laptop for YouTube controls. Webpages reload when you switch, blank or move displays. Use Open externally if embedding is blocked. Online links and players need internet.</p>
@@ -1080,7 +1080,7 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 <h3>Continue a lecture</h3>
 <p>Open Sessions (Ctrl+S) to name, duplicate or switch classes for the same PDF. The green dot means local saving is available. Amber means saving. Red means you need a JSON backup.</p>
 <p>Export PDF (Ctrl+Shift+S) saves an annotated copy. Use Data &amp; Backup to keep editable notes or transfer them to another browser.</p>
-<small><span class="pmCredit"><a href="https://mazhar17.github.io/pm" target="_blank" rel="noopener">Presentation Manager</a> ©2026 <a href="https://mazhar17.github.io/MI" target="_blank" rel="noopener">Prof. Mazharul Islam</a> · Distributed under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution (CC BY) 4.0 International License</a></span><br>v2.7.1 · PDF.js 5.6.205 by Mozilla contributors, Apache 2.0. PDF export uses pdf-lib 1.17.1 by Andrew Dillon, MIT. Third-party licenses embedded in this file.</small>
+<small><span class="pmCredit"><a href="https://mazhar17.github.io/pm" target="_blank" rel="noopener">Presentation Manager</a> ©2026 <a href="https://mazhar17.github.io/MI" target="_blank" rel="noopener">Prof. Mazharul Islam</a> · Distributed under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution (CC BY) 4.0 International License</a></span><br>v2.7.2 · PDF.js 5.6.205 by Mozilla contributors, Apache 2.0. PDF export uses pdf-lib 1.17.1 by Andrew Dillon, MIT. Third-party licenses embedded in this file.</small>
 </section>
 <section id="settings" hidden>
 <h2>Presentation settings</h2>
@@ -1111,7 +1111,7 @@ body:has(#viewer:not([hidden]) #sheetNav261:not([hidden])) #toast{top:auto;botto
 const Presenter=(()=>{
 const APP_ID = "mi_lecture_presenter";             // Stable ID for existing workspaces and browser sessions
   const APP_NAME = "Presentation Manager";
-  const VERSION = "v2.7.1";
+  const VERSION = "v2.7.2";
   const TOOL_URL = "https://mazhar17.github.io/pm";
   const KEY = APP_ID + "_app_v1";
   const SEEN = APP_ID + "_seen";
@@ -1831,7 +1831,7 @@ async function preview24(file=null,direct=false){
  }
 }
 function save24(){
- const title=safeName(packTitle.value).slice(0,100);
+ const title=safeName(packTitle.value.trim().replace(/(?:\.(?:pm|milp))+$/i,'')).slice(0,100);
  if(!title){packStatus.textContent='Enter a workspace name.';packTitle.focus();return}
  const {m}=packDraft;
  m.title=title;
@@ -1839,7 +1839,7 @@ function save24(){
  head.set(new TextEncoder().encode(magic24));new DataView(head.buffer).setUint32(8,json.byteLength,true);
  // File slices keep large video payloads out of JSON and the JavaScript heap.
  const blob=new Blob([head,json,...files21.filter(t=>!t.online).map(t=>t.source24)],{type:'application/octet-stream'});
- download(title+'.milp',blob,blob.type);
+ download(title+'.pm',blob,blob.type);
  lectureName=title;pack24.close();msg('Workspace download requested. Check your Downloads folder.',3600)
 }
 async function restore24(){
@@ -2704,8 +2704,8 @@ async function show21(t,requestedPage){
 function locked21(){return list25.open||pack24.open||add23.open||loading||active||dragId!==null||work.open||studio.open||stage20.open||panel.open||changing||writingPDF}
 async function openFiles(list){
  if(!list.length||locked21())return;
- if(list.some(f=>f&&/\.milp$/i.test(f.name))){
-  if(list.length!==1){msg('Open one .milp workspace at a time.');return}
+ if(list.some(f=>f&&/\.(?:pm|milp)$/i.test(f.name))){
+  if(list.length!==1){msg('Open one .pm workspace at a time.');return}
   return preview24(list[0])
  }
  current21?.video?.pause();
@@ -4091,7 +4091,7 @@ async function openLocal27(){
  const screen=$('#direct27');screen.hidden=false;
  try{
   const response=await fetch('/workspace/'+match[1],{headers:{'X-MI-Open':'1'},cache:'no-store',redirect:'error'});
-  if(!response.ok)throw Error('This link expired. Double-click the original .milp file again.');
+  if(!response.ok)throw Error('This link expired. Double-click the original .pm file again.');
   const file=await response.blob();
   if(files21.length||pack24.open||locked21())throw Error('Use Open workspace to load this lecture.');
   await preview24(file,true);

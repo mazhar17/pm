@@ -1,4 +1,4 @@
-"""Presentation Manager local launcher. Run with an optional .milp path."""
+"""Presentation Manager local launcher. Run with an optional .pm or .milp path."""
 import ctypes
 import http.client
 import os
@@ -16,10 +16,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 APP = Path(__file__).resolve().with_name('index.html')
 HOST = '127.0.0.1'
 PORT = 18733
-VERSION = 'PM-2.7.1'
+VERSION = 'PM-2.7.2'
 PROG = 'MILecturePresenter.Workspace'
 TICKETS = Path(tempfile.gettempdir()) / 'MI-Lecture-Presenter'
 TTL = 120
+
+
+EXTENSIONS = ('.pm', '.milp')
 
 
 def register(remove=False):
@@ -39,10 +42,11 @@ def register(remove=False):
     if remove:
         if read(command) != launch:
             raise ValueError('This installation does not own the file association.')
-        if read('.milp') == PROG:
-            with reg.OpenKey(root, base + '.milp', 0, reg.KEY_WRITE) as key:
-                reg.DeleteValue(key, '')
-        for name in (command, PROG+r'\shell\open', PROG+r'\shell', PROG, '.milp'):
+        for ext in EXTENSIONS:
+            if read(ext) == PROG:
+                with reg.OpenKey(root, base + ext, 0, reg.KEY_WRITE) as key:
+                    reg.DeleteValue(key, '')
+        for name in (command, PROG+r'\shell\open', PROG+r'\shell', PROG):
             try:
                 reg.DeleteKey(root, base + name)
             except OSError:
@@ -50,17 +54,17 @@ def register(remove=False):
     else:
         if not python.is_file() or not APP.is_file():
             raise ValueError('Keep Python for Windows installed and index.html beside this launcher.')
-        if read('.milp') not in ('', PROG) or read(command) not in ('', launch):
+        if any(read(ext) not in ('', PROG) for ext in EXTENSIONS) or read(command) not in ('', launch):
             raise ValueError('Another application is already registered. No change was made.')
-        for key, value in ((PROG, 'Presentation Manager workspace'), (command, launch), ('.milp', PROG)):
+        for key, value in ((PROG, 'Presentation Manager workspace'), (command, launch), *((ext, PROG) for ext in EXTENSIONS)):
             with reg.CreateKey(root, base + key) as k:
                 reg.SetValueEx(k, '', 0, reg.REG_SZ, value)
     ctypes.windll.shell32.SHChangeNotify(0x08000000, 0, None, None)
 
 
 def checked(path):
-    if path.suffix.lower() != '.milp' or not path.is_file():
-        raise ValueError('Choose a local .milp workspace file.')
+    if path.suffix.lower() not in EXTENSIONS or not path.is_file():
+        raise ValueError('Choose a local .pm or .milp workspace file.')
     with path.open('rb') as f:
         if f.read(8) != b'MILP240\n':
             raise ValueError('This file is not a supported Presentation Manager workspace.')
